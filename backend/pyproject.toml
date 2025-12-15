@@ -23,9 +23,9 @@ dependencies = [
 package-mode = false
 
 [tool.poetry.group.dev.dependencies]
-ruff = "^0.14.8"
+ruff = "^0.14.9"
 black = "^25.11.0"
-mypy = "^1.19.0"
+mypy = "^1.19.1"
 pytest = "^8.0"
 pytest-cov = "^6.0"
 httpx = "^0.28"
